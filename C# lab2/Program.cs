@@ -2,7 +2,7 @@
 using System.Threading;
 
 // ----- 1) Просто печать -----
-Console.WriteLine("Hello, Jerry");
+// Console.WriteLine("Hello, Jerry");
 
 // ----- 2) Функция печатает A B C -----
 void PrintABC()
@@ -12,11 +12,11 @@ void PrintABC()
     Console.WriteLine("C");
 }
 
-PrintABC();
-Thread.Sleep(500);
-PrintABC();
-Thread.Sleep(500);
-PrintABC();
+// PrintABC();
+// Thread.Sleep(500);
+// PrintABC();
+// Thread.Sleep(500);
+// PrintABC();
 
 // ----- 3) Три функции A, B, C -----
 void B()
@@ -37,5 +37,5 @@ void A()
     Console.WriteLine("A (конец)");
 }
 
-A();
-A();
+// A();
+// A();
