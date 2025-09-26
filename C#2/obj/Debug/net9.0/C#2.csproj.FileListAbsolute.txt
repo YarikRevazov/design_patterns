@@ -1,0 +1,14 @@
+D:\Работы Университет\design_patterns\C#2\bin\Debug\net9.0\C#2.exe
+D:\Работы Университет\design_patterns\C#2\bin\Debug\net9.0\C#2.deps.json
+D:\Работы Университет\design_patterns\C#2\bin\Debug\net9.0\C#2.runtimeconfig.json
+D:\Работы Университет\design_patterns\C#2\bin\Debug\net9.0\C#2.dll
+D:\Работы Университет\design_patterns\C#2\bin\Debug\net9.0\C#2.pdb
+D:\Работы Университет\design_patterns\C#2\obj\Debug\net9.0\C#2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Работы Университет\design_patterns\C#2\obj\Debug\net9.0\C#2.AssemblyInfoInputs.cache
+D:\Работы Университет\design_patterns\C#2\obj\Debug\net9.0\C#2.AssemblyInfo.cs
+D:\Работы Университет\design_patterns\C#2\obj\Debug\net9.0\C#2.csproj.CoreCompileInputs.cache
+D:\Работы Университет\design_patterns\C#2\obj\Debug\net9.0\C#2.dll
+D:\Работы Университет\design_patterns\C#2\obj\Debug\net9.0\refint\C#2.dll
+D:\Работы Университет\design_patterns\C#2\obj\Debug\net9.0\C#2.pdb
+D:\Работы Университет\design_patterns\C#2\obj\Debug\net9.0\C#2.genruntimeconfig.cache
+D:\Работы Университет\design_patterns\C#2\obj\Debug\net9.0\ref\C#2.dll
